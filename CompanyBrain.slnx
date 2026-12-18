@@ -1,0 +1,9 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/CompanyBrain.Api/CompanyBrain.Api.csproj" />
+    <Project Path="src/CompanyBrain.Core/CompanyBrain.Core.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/CompanyBrain.Tests/CompanyBrain.Tests.csproj" />
+  </Folder>
+</Solution>
